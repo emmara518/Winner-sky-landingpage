@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", system-ui, -apple-system, sans-serif;
+  --font-display: "Poppins", "Cairo", sans-serif;
+  --color-canvas: #F8F8F6;
+  --color-ink: #171717;
+  --color-accent: #FF7900;
+  --color-surface: #EDEDEB;
+}
+
+@layer base {
+  html {
+    font-family: "Cairo", system-ui, -apple-system, sans-serif;
+    background-color: #F8F8F6;
+    color: #171717;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+}
+
+.font-latin {
+  font-family: "Poppins", "Cairo", sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom diagonal clips matching the Winner Sky geometric identity */
+.clip-diagonal-hero {
+  clip-path: polygon(10% 0%, 100% 0%, 92% 100%, 0% 100%);
+}
+
+.clip-diagonal-card {
+  clip-path: polygon(6% 0%, 100% 0%, 94% 100%, 0% 100%);
+}
+
+/* Hide scrollbars cleanly for mobile horizontal gallery */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
